@@ -1,0 +1,27 @@
+CREATE DATABASE DBMS_LAB;
+USE DBMS_LAB;
+CREATE TABLE student_master(
+ROLL_NO INT(5),
+NAME VARCHAR(15),
+SEX VARCHAR(6),
+DOB DATE,
+DOAD DATE,
+CLASS VARCHAR(6),
+GAURDIAN VARCHAR(15),
+ADDRESS VARCHAR(100)
+);
+DESC student_master;
+ALTER TABLE student_master
+MODIFY COLUMN NAME VARCHAR(25);
+DESC student_master;
+ALTER TABLE student_master
+ADD COLUMN TEL_NO INT;
+DESC student_master;
+ALTER TABLE student_master
+DROP COLUMN GAURDIAN;
+DESC student_master;
+TRUNCATE TABLE student_master;
+DESC student_master;
+SELECT* FROM student_master;
+DROP TABLE student_master;
+SHOW TABLES;  
